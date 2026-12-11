@@ -1,0 +1,22 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Local tooling and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+.venv/
+__pycache__/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
